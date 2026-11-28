@@ -1,74 +1,124 @@
-# Invoice & Operations Management System
+<div align="center">
 
-> A private internal business application for invoice generation, customer management, financial tracking, and day-to-day operational workflows.
+# Cloud Invoice SaaS
+### Multi-tenant invoicing & business operations platform
 
-## Product Preview
+**Designed and developed by Karam Alawaj · UAE · 2026**
 
-### Operations Dashboard
-A central view for active sales, invoice volume, balances, status tracking, date-based reporting, and common invoice actions.
+A bilingual, cloud-based business platform that brings invoicing, client accounts, collections, quotations, and financial operations into independent company workspaces — with a separate control plane for the platform owner.
 
-![Invoice App Dashboard](assets/invoice-app-dashboard.png)
+`Multi-tenant SaaS` · `White-label` · `Arabic-first` · `Role-based access` · `Cloud-hosted`
 
-### Customer Management (CRM)
-Customer and company records are organized with invoice counts and outstanding balances to make account follow-up easier.
+</div>
 
-![Invoice App CRM](assets/invoice-app-crm.png)
+---
 
-### Client Account Workflow
-The client profile brings together outstanding balance, invoice history, payment receipts, status changes, duplication/editing actions, and statement generation in one operational view.
+## Product at a glance
 
-![Invoice App Client Profile](assets/invoice-app-client-profile.svg)
+This project began as an internal tool built around real business workflows. After hands-on use in a UAE business-services office, it evolved into a multi-company SaaS architecture: each company has its own branded workspace, users, financial records, and data storage, while the platform owner manages onboarding, subscriptions, plans, and operational controls independently.
 
-### Invoice Creation Workflow
-The invoice workflow supports customer details, payment methods, VAT, discounts, paid amounts, bilingual service descriptions, and live totals.
+In the original office workflow, invoice preparation went from roughly **10 minutes to under one minute**. The current platform builds on that practical foundation with broader operations and multi-tenant controls.
 
-![Create Invoice](assets/invoice-app-create-invoice.png)
+> **Preview note:** The screenshots below are captured from the current application running in an isolated local demonstration environment. All company names, logos, invoices, balances, subscription amounts and accounts are fictional demonstration data, not real customers or commercial pricing.
 
-> **Privacy note:** All public previews use sanitized demonstration data. Real customer records, company data, signatures, stamps, credentials, and production database contents are not published.
+## Product gallery
 
-## Overview
-The system supports practical day-to-day business operations around customer records, invoice creation, calculations, archiving, payments, printable statements, reporting, and workflow assistance.
+### 01 · Company management dashboard
 
-## Key Capabilities
-- Customer and company management
-- Invoice generation, editing, duplication, and archiving
-- Payment receipts and balance tracking
-- Per-client invoice history and account follow-up
-- VAT and discount calculations
-- Printable customer-statement workflows
-- Excel-based financial reporting
-- Arabic/English translation-assisted service entry
-- Internal operational management
+The company administrator's workspace consolidates financial indicators, collections, operational activity, client search and invoice actions.
 
-## Tech Stack
-`Python` · `Flask` · `SQLite` · `HTML5` · `JavaScript` · `Bootstrap 5` · `openpyxl`
+![Company management dashboard](assets/saas-company-dashboard.webp)
 
-## Engineering Focus
-The project emphasizes reliable business workflows, structured records, reporting, maintainable operations tooling, and practical internal usability. It was designed around real operational needs rather than as a standalone UI concept.
+A second demonstration company shows an independent workspace with different branding and financial figures.
 
-## Architecture Snapshot
+![Second company dashboard](assets/saas-second-company-dashboard.webp)
 
-```text
-Browser UI
-   │
-   ▼
-Flask Application
-   │
-   ├── Invoice & Payment Workflows
-   ├── Customer / Company Records
-   ├── Reporting & Statement Generation
-   └── SQLite Persistence
+### 02 · Clients and account management
+
+A structured client directory and individual account view bring invoice history, receipts, outstanding balances and statements together.
+
+![Client directory](assets/saas-client-directory.webp)
+
+![Client account and transaction history](assets/saas-client-account.webp)
+
+### 03 · Invoice creation and branded documents
+
+Create invoices with line items, payment details, discounts, configurable VAT and bilingual service descriptions. Company-specific templates bring branding to the generated documents.
+
+![Invoice creation workspace](assets/saas-invoice-create.webp)
+
+![Branded invoice document](assets/saas-invoice-document.webp)
+
+### 04 · Separate platform owner portal
+
+The owner control plane manages company provisioning, subscription status, plans, user limits and platform operations without being the company's day-to-day financial workspace.
+
+![Platform owner portal with demonstration companies](assets/saas-owner-portal.webp)
+
+![Company onboarding wizard](assets/saas-company-onboarding.webp)
+
+### 05 · Mobile workspace
+
+Separate mobile-oriented layouts support business workflows on smaller touch devices.
+
+<p align="center">
+  <img src="assets/saas-mobile-dashboard.webp" alt="Company dashboard on mobile" width="350">
+</p>
+
+---
+
+## Product capabilities
+
+| Company workspace | Platform management |
+| --- | --- |
+| Admin and employee dashboards | Independent owner control plane |
+| Client records and account statements | Company onboarding and provisioning |
+| Invoices, receipts and credit notes | Subscription and plan management |
+| Quotations and conversion to invoices | Per-company feature and user limits |
+| Payment tracking, expenses and reporting | Branding and document-template configuration |
+| VAT, discounts and Excel exports | Backup, recovery and operational monitoring |
+| Arabic/English document content and translation assistance | Security/audit controls and scoped management tools |
+
+## Engineering highlights
+
+- **Tenant isolation:** an independent SQLite database per company, with company-specific assets and tenant-aware access controls.
+- **Separation of concerns:** independently operated company and owner applications, with distinct authentication boundaries.
+- **Financial integrity:** decimal-based calculation logic, transaction-based document numbering, payment validation, concurrent-edit protection and reconciliation workflows.
+- **Operational resilience:** company backups, encrypted platform backup workflows, database migrations, restore validation and rollback procedures.
+- **Product flexibility:** industry-specific catalogs, configurable plans, branded invoice templates, and dedicated desktop/mobile interfaces.
+- **AI-assisted workflows:** Arabic/English service-entry translation using a managed translation dictionary and optional AI integration.
+
+## Architecture overview
+
+```mermaid
+flowchart LR
+    Users["Company users"] --> Company["Company workspace"]
+    Owner["Platform owner"] --> Control["Owner portal"]
+    Company --> TenantA[("Company A data")]
+    Company --> TenantB[("Company B data")]
+    Company --> TenantC[("Company C data")]
+    Control --> Platform[("Platform metadata")]
+    Control --> Operations["Provisioning • subscriptions • operations"]
 ```
 
-The public architecture intentionally stays high-level and excludes private deployment details, real business records, credentials, signatures, stamps, and other sensitive assets.
+The diagram illustrates logical product boundaries only. Implementation details, deployment configuration and private customer data are intentionally excluded.
 
-## Project Status
-**Private internal system · Portfolio showcase**
+## Technology
 
-The application shown here is a curated public presentation. The working source repository remains private and protected.
+**Backend:** Python · Flask  
+**Data:** SQLite · per-tenant databases · transaction-based financial workflows  
+**Frontend:** Jinja2 · HTML/CSS · JavaScript · Bootstrap  
+**Cloud:** Linux · Gunicorn · Nginx · Oracle Cloud infrastructure  
+**Supporting tools:** openpyxl · cryptography · QR document verification · Gemini integration
 
-## Source Policy
-**Portfolio showcase only. The production/full source repository is private and protected. Source code, business data, credentials, internal assets, and sensitive implementation details are intentionally not published.**
+## Status
 
-## Rights
-© Karam Alawaj. All rights reserved. No license is granted to copy, redistribute, reuse, or republish proprietary source or implementation details.
+**Working SaaS product · Private implementation · Public portfolio showcase**
+
+The original business workflow has been used in a real operational environment. The multi-tenant edition is being developed and validated for broader commercial deployment. This showcase demonstrates product functionality and engineering direction; it is not a claim of certified compliance, unlimited capacity, or completed independent security certification.
+
+## Source & privacy
+
+The full source code is maintained privately. This public repository contains only the project overview and sanitized visual demonstrations. Production configuration, passwords, API keys, actual business records, signatures, stamps and proprietary implementation are not published.
+
+**© 2026 Karam Alawaj. All rights reserved.**
