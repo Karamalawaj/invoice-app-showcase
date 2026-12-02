@@ -16,19 +16,20 @@ A bilingual, cloud-based business platform that brings invoicing, client account
 ## Product demo
 
 <p align="center">
-  <strong><a href="https://github.com/Karamalawaj/invoice-app-showcase/raw/refs/heads/main/assets/product-demo.mp4">▶ Open / download the video</a></strong>
+  <strong><a href="https://karamalawaj.github.io/invoice-demo/">▶ Watch the video</a></strong>
   <br>
   <sub>29 seconds · Arabic · Audio included</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Karamalawaj/invoice-app-showcase/raw/refs/heads/main/assets/product-demo.mp4">
+  <a href="https://karamalawaj.github.io/invoice-demo/">
     <img src="assets/product-demo-preview.webp" alt="Play Cloud Invoice SaaS product demonstration — invoice creation, document branding and client accounts" width="720">
   </a>
 </p>
 
 See the invoicing workflow in action — from fast invoice creation and branded documents to financial oversight and organized client accounts.
 
+[Download MP4](https://github.com/Karamalawaj/invoice-app-showcase/raw/refs/heads/main/assets/product-demo.mp4)
 
 ---
 
