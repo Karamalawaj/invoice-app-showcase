@@ -1,9 +1,13 @@
 <div align="center">
 
+<img src="assets/krm-animated.svg" alt="KRM" width="340">
+
+**KRM · Software & AI Solutions**
+
 # Cloud Invoice SaaS
 ### Multi-tenant invoicing & business operations platform
 
-**Designed and developed by Karam Alawaj · UAE · 2026**
+**The first product by KRM** · Founded & developed by Karam Alawaj · UAE · 2026
 
 A bilingual, cloud-based business platform that brings invoicing, client accounts, collections, quotations, and financial operations into independent company workspaces — with a separate control plane for the platform owner.
 
