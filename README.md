@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/krm-logo.webp" alt="KRM — Software & AI Solutions" width="340">
+<img src="assets/krm-logo-motion.gif" alt="KRM — Software & AI Solutions" width="340">
 
 **KRM · Software & AI Solutions**
 
