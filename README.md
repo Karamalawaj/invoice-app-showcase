@@ -13,6 +13,24 @@ A bilingual, cloud-based business platform that brings invoicing, client account
 
 ---
 
+## Product demo · 29 seconds
+
+<p align="center">
+  <a href="assets/product-demo.mp4">
+    <img src="assets/product-demo-cover.webp" alt="Watch the Cloud Invoice SaaS product demo" width="280">
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="assets/product-demo.mp4">▶ Watch the product demo</a></strong> · <a href="https://github.com/Karamalawaj/invoice-app-showcase/raw/refs/heads/main/assets/product-demo.mp4">Open / download MP4</a>
+  <br>
+  <sub>Arabic product showcase · 29 seconds · Audio included</sub>
+</p>
+
+See the invoicing workflow in action — from fast invoice creation and branded documents to financial oversight and organized client accounts.
+
+---
+
 ## Product at a glance
 
 This project began as an internal tool built around real business workflows. After hands-on use in a UAE business-services office, it evolved into a multi-company SaaS architecture: each company has its own branded workspace, users, financial records, and data storage, while the platform owner manages onboarding, subscriptions, plans, and operational controls independently.
